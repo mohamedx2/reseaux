@@ -48,3 +48,5 @@ Cet outil fournit des probabilités basées sur des signaux linguistiques et ne 
 
 ---
 © 2026 Le Vérificateur de Vérité. Tous droits réservés.
+
+# reseaux
